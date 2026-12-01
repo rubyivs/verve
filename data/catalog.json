@@ -1,0 +1,1135 @@
+{
+  "cities": [
+    {
+      "id": "rome",
+      "uk": "Рим",
+      "en": "Rome",
+      "country": "it",
+      "countryUk": "Італія",
+      "countryEn": "Italy",
+      "lat": 41.899,
+      "lon": 12.48,
+      "wiki": "Rome",
+      "tourism": "https://www.turismoroma.it/"
+    },
+    {
+      "id": "florence",
+      "uk": "Флоренція",
+      "en": "Florence",
+      "country": "it",
+      "countryUk": "Італія",
+      "countryEn": "Italy",
+      "lat": 43.771,
+      "lon": 11.255,
+      "wiki": "Florence",
+      "tourism": "https://www.feelflorence.it/"
+    },
+    {
+      "id": "paris",
+      "uk": "Париж",
+      "en": "Paris",
+      "country": "fr",
+      "countryUk": "Франція",
+      "countryEn": "France",
+      "lat": 48.86,
+      "lon": 2.337,
+      "wiki": "Paris",
+      "tourism": "https://parisjetaime.com/"
+    },
+    {
+      "id": "vienna",
+      "uk": "Відень",
+      "en": "Vienna",
+      "country": "at",
+      "countryUk": "Австрія",
+      "countryEn": "Austria",
+      "lat": 48.206,
+      "lon": 16.368,
+      "wiki": "Vienna",
+      "tourism": "https://www.wien.info/"
+    },
+    {
+      "id": "amsterdam",
+      "uk": "Амстердам",
+      "en": "Amsterdam",
+      "country": "nl",
+      "countryUk": "Нідерланди",
+      "countryEn": "Netherlands",
+      "lat": 52.37,
+      "lon": 4.891,
+      "wiki": "Amsterdam",
+      "tourism": "https://www.iamsterdam.com/"
+    },
+    {
+      "id": "lviv",
+      "uk": "Львів",
+      "en": "Lviv",
+      "country": "ua",
+      "countryUk": "Україна",
+      "countryEn": "Ukraine",
+      "lat": 49.842,
+      "lon": 24.03,
+      "wiki": "Lviv",
+      "tourism": "https://lviv.travel/"
+    }
+  ],
+  "places": [
+    {
+      "id": "rome-01",
+      "city": "rome",
+      "uk": "Колізей",
+      "en": "Colosseum",
+      "type": "monument",
+      "styles": [
+        "antiquity"
+      ],
+      "lat": 41.8902,
+      "lon": 12.4922,
+      "minutes": 75,
+      "wiki": "Colosseum",
+      "source": "https://en.wikipedia.org/wiki/Colosseum",
+      "descUk": "Амфітеатр античного Риму, символ римської інженерії.",
+      "descEn": "An ancient Roman amphitheatre and landmark of Roman engineering."
+    },
+    {
+      "id": "rome-02",
+      "city": "rome",
+      "uk": "Пантеон",
+      "en": "Pantheon",
+      "type": "church",
+      "styles": [
+        "antiquity"
+      ],
+      "lat": 41.8986,
+      "lon": 12.4769,
+      "minutes": 35,
+      "wiki": "Pantheon, Rome",
+      "source": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome",
+      "descUk": "Антична споруда з монументальним куполом.",
+      "descEn": "An ancient building with a monumental dome."
+    },
+    {
+      "id": "rome-03",
+      "city": "rome",
+      "uk": "Капітолійські музеї",
+      "en": "Capitoline Museums",
+      "type": "museum",
+      "styles": [
+        "antiquity",
+        "renaissance"
+      ],
+      "lat": 41.8933,
+      "lon": 12.4829,
+      "minutes": 90,
+      "wiki": "Capitoline Museums",
+      "source": "https://en.wikipedia.org/wiki/Capitoline_Museums",
+      "descUk": "Колекції римської скульптури та історії міста.",
+      "descEn": "Collections of Roman sculpture and the city's history."
+    },
+    {
+      "id": "rome-04",
+      "city": "rome",
+      "uk": "Галерея Боргезе",
+      "en": "Borghese Gallery",
+      "type": "gallery",
+      "styles": [
+        "baroque",
+        "renaissance"
+      ],
+      "lat": 41.9142,
+      "lon": 12.4921,
+      "minutes": 120,
+      "wiki": "Galleria Borghese",
+      "source": "https://en.wikipedia.org/wiki/Galleria_Borghese",
+      "descUk": "Живопис і скульптура в історичній віллі.",
+      "descEn": "Painting and sculpture in a historic villa."
+    },
+    {
+      "id": "rome-05",
+      "city": "rome",
+      "uk": "Палац Барберіні",
+      "en": "Palazzo Barberini",
+      "type": "gallery",
+      "styles": [
+        "baroque",
+        "renaissance"
+      ],
+      "lat": 41.9036,
+      "lon": 12.4905,
+      "minutes": 75,
+      "wiki": "Palazzo Barberini",
+      "source": "https://en.wikipedia.org/wiki/Palazzo_Barberini",
+      "descUk": "Бароковий палац із колекцією старого живопису.",
+      "descEn": "A Baroque palace housing old master paintings."
+    },
+    {
+      "id": "rome-06",
+      "city": "rome",
+      "uk": "Римський форум",
+      "en": "Roman Forum",
+      "type": "monument",
+      "styles": [
+        "antiquity"
+      ],
+      "lat": 41.8925,
+      "lon": 12.4853,
+      "minutes": 60,
+      "wiki": "Roman Forum",
+      "source": "https://en.wikipedia.org/wiki/Roman_Forum",
+      "descUk": "Археологічний простір політичного життя давнього Риму.",
+      "descEn": "The archaeological heart of ancient Roman civic life."
+    },
+    {
+      "id": "rome-07",
+      "city": "rome",
+      "uk": "Фонтан Треві",
+      "en": "Trevi Fountain",
+      "type": "monument",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 41.9009,
+      "lon": 12.4833,
+      "minutes": 20,
+      "wiki": "Trevi Fountain",
+      "source": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+      "descUk": "Монументальний фонтан пізнього бароко.",
+      "descEn": "A monumental late Baroque fountain."
+    },
+    {
+      "id": "rome-08",
+      "city": "rome",
+      "uk": "Площа Навона",
+      "en": "Piazza Navona",
+      "type": "monument",
+      "styles": [
+        "baroque",
+        "antiquity"
+      ],
+      "lat": 41.8992,
+      "lon": 12.4731,
+      "minutes": 25,
+      "wiki": "Piazza Navona",
+      "source": "https://en.wikipedia.org/wiki/Piazza_Navona",
+      "descUk": "Історична площа з бароковими фонтанами.",
+      "descEn": "A historic square with Baroque fountains."
+    },
+    {
+      "id": "rome-09",
+      "city": "rome",
+      "uk": "Замок Святого Ангела",
+      "en": "Castel Sant’Angelo",
+      "type": "museum",
+      "styles": [
+        "antiquity",
+        "renaissance"
+      ],
+      "lat": 41.9031,
+      "lon": 12.4663,
+      "minutes": 70,
+      "wiki": "Castel Sant'Angelo",
+      "source": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo",
+      "descUk": "Мавзолей Адріана, згодом фортеця й музей.",
+      "descEn": "Hadrian's mausoleum, later a fortress and museum."
+    },
+    {
+      "id": "rome-10",
+      "city": "rome",
+      "uk": "Сан-Луїджі-деї-Франчезі",
+      "en": "San Luigi dei Francesi",
+      "type": "church",
+      "styles": [
+        "baroque",
+        "renaissance"
+      ],
+      "lat": 41.8999,
+      "lon": 12.4747,
+      "minutes": 25,
+      "wiki": "San Luigi dei Francesi",
+      "source": "https://en.wikipedia.org/wiki/San_Luigi_dei_Francesi",
+      "descUk": "Церква, відома живописом Караваджо.",
+      "descEn": "A church known for paintings by Caravaggio."
+    },
+    {
+      "id": "florence-01",
+      "city": "florence",
+      "uk": "Галерея Уффіці",
+      "en": "Uffizi Gallery",
+      "type": "gallery",
+      "styles": [
+        "renaissance"
+      ],
+      "lat": 43.7687,
+      "lon": 11.255,
+      "minutes": 120,
+      "wiki": "Uffizi",
+      "source": "https://en.wikipedia.org/wiki/Uffizi",
+      "descUk": "Одна з найважливіших колекцій італійського Відродження.",
+      "descEn": "A major collection of Italian Renaissance art."
+    },
+    {
+      "id": "florence-02",
+      "city": "florence",
+      "uk": "Собор Санта-Марія-дель-Фйоре",
+      "en": "Florence Cathedral",
+      "type": "church",
+      "styles": [
+        "gothic",
+        "renaissance"
+      ],
+      "lat": 43.7731,
+      "lon": 11.256,
+      "minutes": 50,
+      "wiki": "Florence Cathedral",
+      "source": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+      "descUk": "Готичний собор із куполом Брунеллескі.",
+      "descEn": "A Gothic cathedral with Brunelleschi's dome."
+    },
+    {
+      "id": "florence-03",
+      "city": "florence",
+      "uk": "Галерея Академії",
+      "en": "Accademia Gallery",
+      "type": "gallery",
+      "styles": [
+        "renaissance"
+      ],
+      "lat": 43.7769,
+      "lon": 11.2587,
+      "minutes": 60,
+      "wiki": "Galleria dell'Accademia",
+      "source": "https://en.wikipedia.org/wiki/Galleria_dell%27Accademia",
+      "descUk": "Музей, де зберігається Давид Мікеланджело.",
+      "descEn": "The museum housing Michelangelo's David."
+    },
+    {
+      "id": "florence-04",
+      "city": "florence",
+      "uk": "Палаццо Веккйо",
+      "en": "Palazzo Vecchio",
+      "type": "museum",
+      "styles": [
+        "gothic",
+        "renaissance"
+      ],
+      "lat": 43.7693,
+      "lon": 11.2561,
+      "minutes": 60,
+      "wiki": "Palazzo Vecchio",
+      "source": "https://en.wikipedia.org/wiki/Palazzo_Vecchio",
+      "descUk": "Історична ратуша з мистецькими інтер'єрами.",
+      "descEn": "The historic town hall with artistic interiors."
+    },
+    {
+      "id": "florence-05",
+      "city": "florence",
+      "uk": "Понте Веккйо",
+      "en": "Ponte Vecchio",
+      "type": "monument",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 43.768,
+      "lon": 11.2531,
+      "minutes": 20,
+      "wiki": "Ponte Vecchio",
+      "source": "https://en.wikipedia.org/wiki/Ponte_Vecchio",
+      "descUk": "Середньовічний міст через Арно.",
+      "descEn": "A medieval bridge over the Arno."
+    },
+    {
+      "id": "florence-06",
+      "city": "florence",
+      "uk": "Палац Пітті",
+      "en": "Pitti Palace",
+      "type": "museum",
+      "styles": [
+        "renaissance",
+        "baroque"
+      ],
+      "lat": 43.7651,
+      "lon": 11.25,
+      "minutes": 90,
+      "wiki": "Palazzo Pitti",
+      "source": "https://en.wikipedia.org/wiki/Palazzo_Pitti",
+      "descUk": "Резиденція з художніми колекціями Медічі.",
+      "descEn": "A palace with Medici art collections."
+    },
+    {
+      "id": "florence-07",
+      "city": "florence",
+      "uk": "Барджелло",
+      "en": "Bargello",
+      "type": "museum",
+      "styles": [
+        "renaissance",
+        "gothic"
+      ],
+      "lat": 43.7704,
+      "lon": 11.2583,
+      "minutes": 60,
+      "wiki": "Bargello",
+      "source": "https://en.wikipedia.org/wiki/Bargello",
+      "descUk": "Національний музей скульптури та декоративного мистецтва.",
+      "descEn": "A national museum of sculpture and decorative arts."
+    },
+    {
+      "id": "florence-08",
+      "city": "florence",
+      "uk": "Санта-Кроче",
+      "en": "Santa Croce",
+      "type": "church",
+      "styles": [
+        "gothic",
+        "renaissance"
+      ],
+      "lat": 43.7687,
+      "lon": 11.2623,
+      "minutes": 50,
+      "wiki": "Santa Croce, Florence",
+      "source": "https://en.wikipedia.org/wiki/Santa_Croce%2C_Florence",
+      "descUk": "Базиліка з фресками та меморіалами видатних діячів.",
+      "descEn": "A basilica with frescoes and memorials to notable figures."
+    },
+    {
+      "id": "florence-09",
+      "city": "florence",
+      "uk": "Санта-Марія-Новелла",
+      "en": "Santa Maria Novella",
+      "type": "church",
+      "styles": [
+        "gothic",
+        "renaissance"
+      ],
+      "lat": 43.7746,
+      "lon": 11.2494,
+      "minutes": 45,
+      "wiki": "Santa Maria Novella",
+      "source": "https://en.wikipedia.org/wiki/Santa_Maria_Novella",
+      "descUk": "Церква з фасадом Альберті та історичними фресками.",
+      "descEn": "A church with Alberti's facade and historic frescoes."
+    },
+    {
+      "id": "florence-10",
+      "city": "florence",
+      "uk": "Капели Медічі",
+      "en": "Medici Chapels",
+      "type": "museum",
+      "styles": [
+        "renaissance",
+        "baroque"
+      ],
+      "lat": 43.7752,
+      "lon": 11.253,
+      "minutes": 45,
+      "wiki": "Medici Chapels",
+      "source": "https://en.wikipedia.org/wiki/Medici_Chapels",
+      "descUk": "Меморіальний комплекс родини Медічі.",
+      "descEn": "The memorial complex of the Medici family."
+    },
+    {
+      "id": "paris-01",
+      "city": "paris",
+      "uk": "Лувр",
+      "en": "Louvre",
+      "type": "museum",
+      "styles": [
+        "antiquity",
+        "renaissance",
+        "baroque"
+      ],
+      "lat": 48.8606,
+      "lon": 2.3376,
+      "minutes": 150,
+      "wiki": "Louvre",
+      "source": "https://en.wikipedia.org/wiki/Louvre",
+      "descUk": "Музей світового мистецтва в колишньому королівському палаці.",
+      "descEn": "A world art museum in a former royal palace."
+    },
+    {
+      "id": "paris-02",
+      "city": "paris",
+      "uk": "Музей Орсе",
+      "en": "Musée d’Orsay",
+      "type": "museum",
+      "styles": [
+        "impressionism",
+        "modern"
+      ],
+      "lat": 48.86,
+      "lon": 2.3266,
+      "minutes": 100,
+      "wiki": "Musée d'Orsay",
+      "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+      "descUk": "Мистецтво XIX століття в будівлі колишнього вокзалу.",
+      "descEn": "Nineteenth-century art in a former railway station."
+    },
+    {
+      "id": "paris-03",
+      "city": "paris",
+      "uk": "Музей Оранжері",
+      "en": "Musée de l’Orangerie",
+      "type": "museum",
+      "styles": [
+        "impressionism",
+        "modern"
+      ],
+      "lat": 48.8638,
+      "lon": 2.3227,
+      "minutes": 60,
+      "wiki": "Musée de l'Orangerie",
+      "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Orangerie",
+      "descUk": "Живопис імпресіоністів, зокрема цикл Латаття Моне.",
+      "descEn": "Impressionist art, including Monet's Water Lilies."
+    },
+    {
+      "id": "paris-04",
+      "city": "paris",
+      "uk": "Сент-Шапель",
+      "en": "Sainte-Chapelle",
+      "type": "church",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 48.8554,
+      "lon": 2.345,
+      "minutes": 40,
+      "wiki": "Sainte-Chapelle",
+      "source": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+      "descUk": "Готична каплиця з вітражами XIII століття.",
+      "descEn": "A Gothic chapel with thirteenth-century stained glass."
+    },
+    {
+      "id": "paris-05",
+      "city": "paris",
+      "uk": "Нотр-Дам",
+      "en": "Notre-Dame de Paris",
+      "type": "church",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 48.853,
+      "lon": 2.3499,
+      "minutes": 45,
+      "wiki": "Notre-Dame de Paris",
+      "source": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+      "descUk": "Визначна пам’ятка французької готики.",
+      "descEn": "A landmark of French Gothic architecture."
+    },
+    {
+      "id": "paris-06",
+      "city": "paris",
+      "uk": "Музей Родена",
+      "en": "Musée Rodin",
+      "type": "museum",
+      "styles": [
+        "modern"
+      ],
+      "lat": 48.8555,
+      "lon": 2.3158,
+      "minutes": 75,
+      "wiki": "Musée Rodin",
+      "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_Rodin",
+      "descUk": "Скульптури Родена в особняку та саду.",
+      "descEn": "Rodin's sculptures in a mansion and garden."
+    },
+    {
+      "id": "paris-07",
+      "city": "paris",
+      "uk": "Петі-Пале",
+      "en": "Petit Palais",
+      "type": "gallery",
+      "styles": [
+        "renaissance",
+        "impressionism",
+        "modern"
+      ],
+      "lat": 48.8661,
+      "lon": 2.3146,
+      "minutes": 70,
+      "wiki": "Petit Palais",
+      "source": "https://en.wikipedia.org/wiki/Petit_Palais",
+      "descUk": "Міський музей образотворчого мистецтва.",
+      "descEn": "The city's museum of fine arts."
+    },
+    {
+      "id": "paris-08",
+      "city": "paris",
+      "uk": "Пантеон Парижа",
+      "en": "Panthéon",
+      "type": "monument",
+      "styles": [
+        "neoclassical"
+      ],
+      "lat": 48.8462,
+      "lon": 2.3461,
+      "minutes": 45,
+      "wiki": "Panthéon",
+      "source": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+      "descUk": "Неокласичний монумент і національна усипальниця.",
+      "descEn": "A Neoclassical monument and national mausoleum."
+    },
+    {
+      "id": "paris-09",
+      "city": "paris",
+      "uk": "Музей Клюні",
+      "en": "Musée de Cluny",
+      "type": "museum",
+      "styles": [
+        "gothic",
+        "antiquity"
+      ],
+      "lat": 48.8507,
+      "lon": 2.3432,
+      "minutes": 60,
+      "wiki": "Musée de Cluny",
+      "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_de_Cluny",
+      "descUk": "Музей середньовічного мистецтва біля римських терм.",
+      "descEn": "A medieval art museum near Roman baths."
+    },
+    {
+      "id": "paris-10",
+      "city": "paris",
+      "uk": "Музей Пікассо",
+      "en": "Musée Picasso",
+      "type": "museum",
+      "styles": [
+        "modern"
+      ],
+      "lat": 48.8598,
+      "lon": 2.3623,
+      "minutes": 75,
+      "wiki": "Musée Picasso",
+      "source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_Picasso",
+      "descUk": "Колекція робіт Пабло Пікассо в історичному особняку.",
+      "descEn": "A collection of Picasso's work in a historic mansion."
+    },
+    {
+      "id": "vienna-01",
+      "city": "vienna",
+      "uk": "Музей історії мистецтв",
+      "en": "Kunsthistorisches Museum",
+      "type": "museum",
+      "styles": [
+        "renaissance",
+        "baroque",
+        "antiquity"
+      ],
+      "lat": 48.2038,
+      "lon": 16.3616,
+      "minutes": 120,
+      "wiki": "Kunsthistorisches Museum",
+      "source": "https://en.wikipedia.org/wiki/Kunsthistorisches_Museum",
+      "descUk": "Імперські колекції живопису, скульптури та старожитностей.",
+      "descEn": "Imperial collections of paintings, sculpture and antiquities."
+    },
+    {
+      "id": "vienna-02",
+      "city": "vienna",
+      "uk": "Альбертіна",
+      "en": "Albertina",
+      "type": "gallery",
+      "styles": [
+        "impressionism",
+        "modern",
+        "renaissance"
+      ],
+      "lat": 48.2046,
+      "lon": 16.3682,
+      "minutes": 80,
+      "wiki": "Albertina, Vienna",
+      "source": "https://en.wikipedia.org/wiki/Albertina%2C_Vienna",
+      "descUk": "Графіка та живопис різних епох.",
+      "descEn": "Prints, drawings and paintings across centuries."
+    },
+    {
+      "id": "vienna-03",
+      "city": "vienna",
+      "uk": "Верхній Бельведер",
+      "en": "Upper Belvedere",
+      "type": "gallery",
+      "styles": [
+        "baroque",
+        "modern"
+      ],
+      "lat": 48.1915,
+      "lon": 16.3809,
+      "minutes": 90,
+      "wiki": "Belvedere, Vienna",
+      "source": "https://en.wikipedia.org/wiki/Belvedere%2C_Vienna",
+      "descUk": "Бароковий палац із австрійським мистецтвом.",
+      "descEn": "A Baroque palace with Austrian art."
+    },
+    {
+      "id": "vienna-04",
+      "city": "vienna",
+      "uk": "Собор Святого Стефана",
+      "en": "St Stephen’s Cathedral",
+      "type": "church",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 48.2085,
+      "lon": 16.3731,
+      "minutes": 35,
+      "wiki": "St. Stephen's Cathedral, Vienna",
+      "source": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral%2C_Vienna",
+      "descUk": "Готичний собор у серці Відня.",
+      "descEn": "A Gothic cathedral in the heart of Vienna."
+    },
+    {
+      "id": "vienna-05",
+      "city": "vienna",
+      "uk": "Гофбург",
+      "en": "Hofburg",
+      "type": "museum",
+      "styles": [
+        "baroque",
+        "renaissance"
+      ],
+      "lat": 48.2064,
+      "lon": 16.3652,
+      "minutes": 90,
+      "wiki": "Hofburg",
+      "source": "https://en.wikipedia.org/wiki/Hofburg",
+      "descUk": "Колишня імператорська резиденція Габсбургів.",
+      "descEn": "The former imperial residence of the Habsburgs."
+    },
+    {
+      "id": "vienna-06",
+      "city": "vienna",
+      "uk": "Музей Леопольда",
+      "en": "Leopold Museum",
+      "type": "museum",
+      "styles": [
+        "modern"
+      ],
+      "lat": 48.2026,
+      "lon": 16.3586,
+      "minutes": 75,
+      "wiki": "Leopold Museum",
+      "source": "https://en.wikipedia.org/wiki/Leopold_Museum",
+      "descUk": "Австрійський модернізм, зокрема роботи Егона Шіле.",
+      "descEn": "Austrian modernism, including works by Egon Schiele."
+    },
+    {
+      "id": "vienna-07",
+      "city": "vienna",
+      "uk": "Музей сучасного мистецтва",
+      "en": "mumok",
+      "type": "museum",
+      "styles": [
+        "modern"
+      ],
+      "lat": 48.2034,
+      "lon": 16.358,
+      "minutes": 75,
+      "wiki": "Museum of Modern Art, Vienna",
+      "source": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art%2C_Vienna",
+      "descUk": "Колекція сучасного мистецтва в Музейному кварталі.",
+      "descEn": "Modern and contemporary art in the MuseumsQuartier."
+    },
+    {
+      "id": "vienna-08",
+      "city": "vienna",
+      "uk": "Віденська державна опера",
+      "en": "Vienna State Opera",
+      "type": "monument",
+      "styles": [
+        "neoclassical"
+      ],
+      "lat": 48.203,
+      "lon": 16.369,
+      "minutes": 25,
+      "wiki": "Vienna State Opera",
+      "source": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+      "descUk": "Історична оперна будівля на Рінгштрассе.",
+      "descEn": "A historic opera house on the Ringstrasse."
+    },
+    {
+      "id": "vienna-09",
+      "city": "vienna",
+      "uk": "Карлскірхе",
+      "en": "Karlskirche",
+      "type": "church",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 48.1982,
+      "lon": 16.3714,
+      "minutes": 35,
+      "wiki": "Karlskirche",
+      "source": "https://en.wikipedia.org/wiki/Karlskirche",
+      "descUk": "Барокова церква з характерним куполом.",
+      "descEn": "A Baroque church with a distinctive dome."
+    },
+    {
+      "id": "vienna-10",
+      "city": "vienna",
+      "uk": "Музей прикладного мистецтва",
+      "en": "MAK",
+      "type": "museum",
+      "styles": [
+        "modern",
+        "renaissance"
+      ],
+      "lat": 48.2077,
+      "lon": 16.381,
+      "minutes": 65,
+      "wiki": "Museum of Applied Arts, Vienna",
+      "source": "https://en.wikipedia.org/wiki/Museum_of_Applied_Arts%2C_Vienna",
+      "descUk": "Дизайн, декоративне мистецтво й ремесла.",
+      "descEn": "Design, decorative arts and craftsmanship."
+    },
+    {
+      "id": "amsterdam-01",
+      "city": "amsterdam",
+      "uk": "Рейксмузеум",
+      "en": "Rijksmuseum",
+      "type": "museum",
+      "styles": [
+        "baroque",
+        "renaissance"
+      ],
+      "lat": 52.36,
+      "lon": 4.8852,
+      "minutes": 120,
+      "wiki": "Rijksmuseum",
+      "source": "https://en.wikipedia.org/wiki/Rijksmuseum",
+      "descUk": "Національна колекція нідерландського мистецтва.",
+      "descEn": "The national collection of Dutch art."
+    },
+    {
+      "id": "amsterdam-02",
+      "city": "amsterdam",
+      "uk": "Музей Ван Гога",
+      "en": "Van Gogh Museum",
+      "type": "museum",
+      "styles": [
+        "impressionism",
+        "modern"
+      ],
+      "lat": 52.3584,
+      "lon": 4.8811,
+      "minutes": 90,
+      "wiki": "Van Gogh Museum",
+      "source": "https://en.wikipedia.org/wiki/Van_Gogh_Museum",
+      "descUk": "Живопис і рисунки Вінсента ван Гога.",
+      "descEn": "Paintings and drawings by Vincent van Gogh."
+    },
+    {
+      "id": "amsterdam-03",
+      "city": "amsterdam",
+      "uk": "Стеделейк",
+      "en": "Stedelijk Museum",
+      "type": "museum",
+      "styles": [
+        "modern"
+      ],
+      "lat": 52.358,
+      "lon": 4.8798,
+      "minutes": 75,
+      "wiki": "Stedelijk Museum Amsterdam",
+      "source": "https://en.wikipedia.org/wiki/Stedelijk_Museum_Amsterdam",
+      "descUk": "Сучасне мистецтво й дизайн.",
+      "descEn": "Modern and contemporary art and design."
+    },
+    {
+      "id": "amsterdam-04",
+      "city": "amsterdam",
+      "uk": "Будинок Рембрандта",
+      "en": "Rembrandt House Museum",
+      "type": "museum",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 52.3694,
+      "lon": 4.9012,
+      "minutes": 55,
+      "wiki": "Rembrandt House Museum",
+      "source": "https://en.wikipedia.org/wiki/Rembrandt_House_Museum",
+      "descUk": "Історичний будинок і майстерня художника.",
+      "descEn": "The artist's historic home and studio."
+    },
+    {
+      "id": "amsterdam-05",
+      "city": "amsterdam",
+      "uk": "Будинок Анни Франк",
+      "en": "Anne Frank House",
+      "type": "museum",
+      "styles": [
+        "history"
+      ],
+      "lat": 52.3752,
+      "lon": 4.884,
+      "minutes": 70,
+      "wiki": "Anne Frank House",
+      "source": "https://en.wikipedia.org/wiki/Anne_Frank_House",
+      "descUk": "Меморіальний музей історії Другої світової війни.",
+      "descEn": "A memorial museum of Second World War history."
+    },
+    {
+      "id": "amsterdam-06",
+      "city": "amsterdam",
+      "uk": "Королівський палац",
+      "en": "Royal Palace Amsterdam",
+      "type": "monument",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 52.3732,
+      "lon": 4.8914,
+      "minutes": 55,
+      "wiki": "Royal Palace of Amsterdam",
+      "source": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+      "descUk": "Колишня ратуша нідерландського Золотого віку.",
+      "descEn": "A former town hall of the Dutch Golden Age."
+    },
+    {
+      "id": "amsterdam-07",
+      "city": "amsterdam",
+      "uk": "Ауде-Керк",
+      "en": "Oude Kerk",
+      "type": "church",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 52.3745,
+      "lon": 4.8981,
+      "minutes": 40,
+      "wiki": "Oude Kerk, Amsterdam",
+      "source": "https://en.wikipedia.org/wiki/Oude_Kerk%2C_Amsterdam",
+      "descUk": "Історична готична церква і культурний простір.",
+      "descEn": "A historic Gothic church and cultural venue."
+    },
+    {
+      "id": "amsterdam-08",
+      "city": "amsterdam",
+      "uk": "Ньїве-Керк",
+      "en": "Nieuwe Kerk",
+      "type": "church",
+      "styles": [
+        "gothic"
+      ],
+      "lat": 52.3739,
+      "lon": 4.8918,
+      "minutes": 35,
+      "wiki": "Nieuwe Kerk, Amsterdam",
+      "source": "https://en.wikipedia.org/wiki/Nieuwe_Kerk%2C_Amsterdam",
+      "descUk": "Готична церква, що використовується для виставок.",
+      "descEn": "A Gothic church used for exhibitions."
+    },
+    {
+      "id": "amsterdam-09",
+      "city": "amsterdam",
+      "uk": "Музей історії Амстердама",
+      "en": "Amsterdam Museum",
+      "type": "museum",
+      "styles": [
+        "history"
+      ],
+      "lat": 52.3665,
+      "lon": 4.902,
+      "minutes": 65,
+      "wiki": "Amsterdam Museum",
+      "source": "https://en.wikipedia.org/wiki/Amsterdam_Museum",
+      "descUk": "Міська історія та культура; перевіряйте актуальну локацію.",
+      "descEn": "City history and culture; check the current venue."
+    },
+    {
+      "id": "amsterdam-10",
+      "city": "amsterdam",
+      "uk": "Музей Віллет-Голтгайзен",
+      "en": "Willet-Holthuysen Museum",
+      "type": "museum",
+      "styles": [
+        "baroque",
+        "history"
+      ],
+      "lat": 52.3659,
+      "lon": 4.8998,
+      "minutes": 50,
+      "wiki": "Museum Willet-Holthuysen",
+      "source": "https://en.wikipedia.org/wiki/Museum_Willet-Holthuysen",
+      "descUk": "Історичний будинок на каналі з декоративними інтер'єрами.",
+      "descEn": "A historic canal house with decorative interiors."
+    },
+    {
+      "id": "lviv-01",
+      "city": "lviv",
+      "uk": "Львівська опера",
+      "en": "Lviv Opera",
+      "type": "monument",
+      "styles": [
+        "neoclassical",
+        "baroque"
+      ],
+      "lat": 49.844,
+      "lon": 24.0265,
+      "minutes": 25,
+      "wiki": "Lviv Theatre of Opera and Ballet",
+      "source": "https://en.wikipedia.org/wiki/Lviv_Theatre_of_Opera_and_Ballet",
+      "descUk": "Історичний театр із розкішним фасадом.",
+      "descEn": "A historic theatre with an ornate facade."
+    },
+    {
+      "id": "lviv-02",
+      "city": "lviv",
+      "uk": "Площа Ринок",
+      "en": "Rynok Square",
+      "type": "monument",
+      "styles": [
+        "renaissance",
+        "baroque"
+      ],
+      "lat": 49.8416,
+      "lon": 24.0315,
+      "minutes": 25,
+      "wiki": "Market Square, Lviv",
+      "source": "https://en.wikipedia.org/wiki/Market_Square%2C_Lviv",
+      "descUk": "Історичне серце міста з кам’яницями різних епох.",
+      "descEn": "The historic centre with townhouses from different periods."
+    },
+    {
+      "id": "lviv-03",
+      "city": "lviv",
+      "uk": "Латинський катедральний собор",
+      "en": "Latin Cathedral",
+      "type": "church",
+      "styles": [
+        "gothic",
+        "baroque"
+      ],
+      "lat": 49.8406,
+      "lon": 24.0308,
+      "minutes": 30,
+      "wiki": "Latin Cathedral, Lviv",
+      "source": "https://en.wikipedia.org/wiki/Latin_Cathedral%2C_Lviv",
+      "descUk": "Середньовічний собор із готичними та бароковими елементами.",
+      "descEn": "A medieval cathedral with Gothic and Baroque elements."
+    },
+    {
+      "id": "lviv-04",
+      "city": "lviv",
+      "uk": "Вірменський собор",
+      "en": "Armenian Cathedral",
+      "type": "church",
+      "styles": [
+        "history",
+        "gothic"
+      ],
+      "lat": 49.843,
+      "lon": 24.031,
+      "minutes": 30,
+      "wiki": "Armenian Cathedral of Lviv",
+      "source": "https://en.wikipedia.org/wiki/Armenian_Cathedral_of_Lviv",
+      "descUk": "Історичний храм вірменської громади Львова.",
+      "descEn": "A historic church of Lviv's Armenian community."
+    },
+    {
+      "id": "lviv-05",
+      "city": "lviv",
+      "uk": "Домініканський собор",
+      "en": "Dominican Church",
+      "type": "church",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 49.8429,
+      "lon": 24.034,
+      "minutes": 30,
+      "wiki": "Dominican Church, Lviv",
+      "source": "https://en.wikipedia.org/wiki/Dominican_Church%2C_Lviv",
+      "descUk": "Бароковий храм у старому місті.",
+      "descEn": "A Baroque church in the old town."
+    },
+    {
+      "id": "lviv-06",
+      "city": "lviv",
+      "uk": "Каплиця Боїмів",
+      "en": "Boim Chapel",
+      "type": "monument",
+      "styles": [
+        "renaissance"
+      ],
+      "lat": 49.8406,
+      "lon": 24.0315,
+      "minutes": 20,
+      "wiki": "Boim Chapel",
+      "source": "https://en.wikipedia.org/wiki/Boim_Chapel",
+      "descUk": "Ренесансна каплиця з різьбленим фасадом.",
+      "descEn": "A Renaissance chapel with a carved facade."
+    },
+    {
+      "id": "lviv-07",
+      "city": "lviv",
+      "uk": "Палац Потоцьких",
+      "en": "Potocki Palace",
+      "type": "gallery",
+      "styles": [
+        "neoclassical",
+        "baroque"
+      ],
+      "lat": 49.8378,
+      "lon": 24.0266,
+      "minutes": 60,
+      "wiki": "Potocki Palace, Lviv",
+      "source": "https://en.wikipedia.org/wiki/Potocki_Palace%2C_Lviv",
+      "descUk": "Палацова архітектура й мистецька колекція.",
+      "descEn": "Palace architecture and an art collection."
+    },
+    {
+      "id": "lviv-08",
+      "city": "lviv",
+      "uk": "Історичний музей",
+      "en": "Lviv Historical Museum",
+      "type": "museum",
+      "styles": [
+        "history",
+        "renaissance"
+      ],
+      "lat": 49.842,
+      "lon": 24.0324,
+      "minutes": 60,
+      "wiki": "Lviv Historical Museum",
+      "source": "https://en.wikipedia.org/wiki/Lviv_Historical_Museum",
+      "descUk": "Музей історії Львова у кам’яницях площі Ринок.",
+      "descEn": "Lviv history in the townhouses of Rynok Square."
+    },
+    {
+      "id": "lviv-09",
+      "city": "lviv",
+      "uk": "Національний музей імені Шептицького",
+      "en": "Andrey Sheptytsky National Museum",
+      "type": "museum",
+      "styles": [
+        "history",
+        "modern"
+      ],
+      "lat": 49.8429,
+      "lon": 24.0276,
+      "minutes": 75,
+      "wiki": "Lviv National Museum",
+      "source": "https://en.wikipedia.org/wiki/Lviv_National_Museum",
+      "descUk": "Українське мистецтво, іконопис і живопис.",
+      "descEn": "Ukrainian art, icon painting and fine art."
+    },
+    {
+      "id": "lviv-10",
+      "city": "lviv",
+      "uk": "Собор Святого Юра",
+      "en": "St George’s Cathedral",
+      "type": "church",
+      "styles": [
+        "baroque"
+      ],
+      "lat": 49.8388,
+      "lon": 24.0128,
+      "minutes": 35,
+      "wiki": "St. George's Cathedral, Lviv",
+      "source": "https://en.wikipedia.org/wiki/St._George%27s_Cathedral%2C_Lviv",
+      "descUk": "Видатний ансамбль барокової сакральної архітектури.",
+      "descEn": "A notable ensemble of Baroque sacred architecture."
+    }
+  ]
+}

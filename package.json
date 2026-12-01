@@ -1,0 +1,14 @@
+{
+  "name": "verve-cultural-routes",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "export:feedback": "node server/export-feedback.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

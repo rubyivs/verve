@@ -1,0 +1,9 @@
+.env
+node_modules/
+data/*.sqlite*
+.env.*
+!.env.example
+private-exports/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
