@@ -1,6 +1,7 @@
 .env
 node_modules/
 data/*.sqlite*
+.env
 .env.*
 !.env.example
 private-exports/
