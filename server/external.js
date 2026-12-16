@@ -89,7 +89,7 @@ function strip(s = '') {
   return s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
 }
 // Перевірені обкладинки не залежать від доступності API метаданих.
-const curatedPhotos = JSON.parse(fs.readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
+export const curatedPhotos = JSON.parse(fs.readFileSync(new URL('../data/photos.json', import.meta.url), 'utf8'));
 export async function getPhoto(db, title) {
   if (Object.hasOwn(curatedPhotos, title)) return curatedPhotos[title];
   const key = 'photo-v2:' + title;

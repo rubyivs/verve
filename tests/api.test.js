@@ -124,16 +124,24 @@ test('static files available', async () => {
   assert.equal((await fetch(base + '/app.js')).status, 200);
   assert.equal((await fetch(base + '/data/catalog.json')).status, 404);
 });
-test('curated photos return without remote API for all six themes', async () => {
-  for (const title of ['Colosseum', 'Florence Cathedral', "Musée d'Orsay", 'Belvedere, Vienna', 'Rijksmuseum', 'Dominican Church, Lviv']) {
+test('all catalogue photos are bundled and attributed without remote API', async () => {
+  const catalog = await (await fetch(base + '/api/catalog')).json();
+  const titles = new Set([...catalog.cities, ...catalog.places].map(p => p.wiki));
+  assert.equal(titles.size, 66);
+  assert.equal(Object.keys(catalog.photos).length, titles.size);
+  for (const title of titles) {
     const r = await fetch(base + '/api/photo?title=' + encodeURIComponent(title));
-    assert.equal(r.status, 200);
-    const {
-      photo
-    } = await r.json();
+    assert.equal(r.status, 200, title);
+    const { photo } = await r.json();
+    assert.deepEqual(photo, catalog.photos[title]);
     assert.equal(photo.curated, true);
-    assert.match(photo.url, /^https:\/\/thumb\.wikimedia\.org\//);
-    assert.ok(photo.author && photo.license && photo.source && photo.alternates.length >= 2);
+    assert.match(photo.url, /^\/photos\/[a-f0-9]+\.jpg$/);
+    assert.ok(photo.author && photo.license && photo.source && photo.licenseUrl && photo.alternates.length >= 1, title);
+    const response = await fetch(base + photo.url);
+    assert.equal(response.status, 200, title);
+    assert.equal(response.headers.get('content-type'), 'image/jpeg');
+    const bytes = Buffer.from(await response.arrayBuffer());
+    assert.ok(bytes[0] === 0xff && bytes[1] === 0xd8, title);
   }
 });
 test('all six city cover photos have attribution', async () => {

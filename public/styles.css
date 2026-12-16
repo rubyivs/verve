@@ -382,3 +382,9 @@ dialog .media { height:280px; }
 .media .photo-credit[hidden]{display:none}
 .photo-retry{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);border:1px solid #fff8ee99;background:#422731e8;color:#fff8ee;padding:6px 12px;border-radius:4px;font-size:.75rem;white-space:nowrap;z-index:2}
 .photo-retry:focus-visible{outline:2px solid #fff8ee}
+
+/* Keep credits readable without covering the photograph. Full author text is available via the source link. */
+.media .photo-credit { display: flex; justify-content: flex-end; align-items: center; gap: .25em; white-space: nowrap; }
+.media .photo-credit a:first-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.media .photo-credit a:last-child { flex: none; }
+.media .photo-credit[hidden] { display: none; }

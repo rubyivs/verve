@@ -200,6 +200,8 @@ function paintPhoto(el, p) {
   const urls = [...new Set([p.url, ...(p.alternates || [])].filter(Boolean))];
   const img = document.createElement('img');
   img.alt = '';
+  img.loading = 'lazy';
+  img.decoding = 'async';
   let i = 0;
   img.style.visibility = 'hidden';
   const credit = document.createElement('div');
@@ -210,6 +212,7 @@ function paintPhoto(el, p) {
   a.target = '_blank';
   a.rel = 'noopener';
   a.textContent = p.author || 'Wikimedia Commons';
+  a.title = p.author || 'Wikimedia Commons';
   const l = document.createElement('a');
   l.href = p.licenseUrl;
   l.target = '_blank';
@@ -283,7 +286,7 @@ function themeCard(x) {
   return `<article class="theme-card">${media(themeWiki(x))}<div class="content"><div class="eyebrow">${esc(name(findCity(x.city)))}</div><h3>${esc(name(x))}</h3><p class="muted small">${esc(t(x.descUk, x.descEn))}</p>${btn(t('Побудувати маршрут', 'Plan this route'), 'theme:' + x.city + ':' + x.style, 'secondary smallbtn')}</div></article>`;
 }
 function home() {
-  return `<section class="hero"><svg class="hero-fallback" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".4" aria-hidden="true"><path d="M5 90h90M8 80h84M12 80V33h76v47M8 33h84L50 7 8 33ZM20 38v41m15-41v41m15-41v41m15-41v41m15-41v41M15 44h70M15 60h70M20 25h60"/></svg><img class="hero-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/1280px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg" alt="" data-hero><div class="copy"><div class="eyebrow">THE ART OF DISCOVERY · 01</div><h1>${t('Подорожуй тим, що тебе надихає.', 'Travel through what inspires you.')}</h1><p>${t('Відкривай культурну спадщину Європи. Знаходь музеї, пам’ятки та мистецтво, а VERVE складе твій власний маршрут.', 'Discover Europe’s cultural heritage. Find museums, landmarks and art, and let VERVE create your own route.')}</p><div class="actions">${link(t('Створити маршрут', 'Create a route'), 'planner', 'light')}${link(t('Надихни мене', 'Inspire me'), 'inspire', 'ghost')}</div></div><div class="hero-note"><a href="https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg" target="_blank" rel="noopener">Photo by DAVID ILIFF</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></div></section><div class="shell home-shell"><section class="section"><div class="section-head"><div><div class="eyebrow">01 / ${t('ДЕСТИНАЦІЇ', 'DESTINATIONS')}</div><h2>${t('Міста з історією', 'Cities with a story')}</h2><p class="muted">${t('Шість міст, п’ять країн, десятки причин вирушити.', 'Six cities, five countries, dozens of reasons to explore.')}</p></div>${link(t('Усі місця ↗', 'All places ↗'), 'explore', 'secondary')}</div><div class="citygrid">${catalog.cities.map(cityCard).join('')}</div></section><section class="band"><div><div class="eyebrow">02 / CURATED FOR YOU</div><h2>${t('Знайди свій напрямок', 'Find your direction')}</h2><p>${t('Обери улюблену епоху, стиль або вид мистецтва.', 'Choose your favourite era, style or type of art.')}</p></div>${link(t('Відкрити рекомендації', 'Discover recommendations'), 'inspire', 'light')}</section><section class="section"><div class="section-head"><div><div class="eyebrow">03 / ${t('КОЛЕКЦІЇ', 'COLLECTIONS')}</div><h2>${t('Подорожі з історією', 'Journeys with a story')}</h2></div>${link(t('Усі маршрути', 'All themes'), 'themes', 'secondary')}</div><div class="themegrid">${themes.slice(0, 3).map(themeCard).join('')}</div></section></div>`;
+  return `<section class="hero"><svg class="hero-fallback" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".4" aria-hidden="true"><path d="M5 90h90M8 80h84M12 80V33h76v47M8 33h84L50 7 8 33ZM20 38v41m15-41v41m15-41v41m15-41v41m15-41v41M15 44h70M15 60h70M20 25h60"/></svg><img class="hero-photo" src="${esc(photos.get('Colosseum')?.url || 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/1280px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg')}" alt="" data-hero><div class="copy"><div class="eyebrow">THE ART OF DISCOVERY · 01</div><h1>${t('Подорожуй тим, що тебе надихає.', 'Travel through what inspires you.')}</h1><p>${t('Відкривай культурну спадщину Європи. Знаходь музеї, пам’ятки та мистецтво, а VERVE складе твій власний маршрут.', 'Discover Europe’s cultural heritage. Find museums, landmarks and art, and let VERVE create your own route.')}</p><div class="actions">${link(t('Створити маршрут', 'Create a route'), 'planner', 'light')}${link(t('Надихни мене', 'Inspire me'), 'inspire', 'ghost')}</div></div><div class="hero-note"><a href="https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg" target="_blank" rel="noopener">Photo by DAVID ILIFF</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></div></section><div class="shell home-shell"><section class="section"><div class="section-head"><div><div class="eyebrow">01 / ${t('ДЕСТИНАЦІЇ', 'DESTINATIONS')}</div><h2>${t('Міста з історією', 'Cities with a story')}</h2><p class="muted">${t('Шість міст, п’ять країн, десятки причин вирушити.', 'Six cities, five countries, dozens of reasons to explore.')}</p></div>${link(t('Усі місця ↗', 'All places ↗'), 'explore', 'secondary')}</div><div class="citygrid">${catalog.cities.map(cityCard).join('')}</div></section><section class="band"><div><div class="eyebrow">02 / CURATED FOR YOU</div><h2>${t('Знайди свій напрямок', 'Find your direction')}</h2><p>${t('Обери улюблену епоху, стиль або вид мистецтва.', 'Choose your favourite era, style or type of art.')}</p></div>${link(t('Відкрити рекомендації', 'Discover recommendations'), 'inspire', 'light')}</section><section class="section"><div class="section-head"><div><div class="eyebrow">03 / ${t('КОЛЕКЦІЇ', 'COLLECTIONS')}</div><h2>${t('Подорожі з історією', 'Journeys with a story')}</h2></div>${link(t('Усі маршрути', 'All themes'), 'themes', 'secondary')}</div><div class="themegrid">${themes.slice(0, 3).map(themeCard).join('')}</div></section></div>`;
 }
 function explore() {
   const countries = [...new Map(catalog.cities.map(c => [c.country, c])).values()];
@@ -760,6 +763,7 @@ window.addEventListener('load', () => {
 });
 try {
   catalog = await api('/api/catalog');
+  photos = new Map(Object.entries(catalog.photos || {}));
   page = location.hash.slice(1) in pages ? location.hash.slice(1) : 'home';
   render();
 } catch (e) {

@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { surveyConfig, createFeedbackStore, authorized } from './feedback.js';
 import { openDb, cities, getPlaces } from './db.js';
-import { getGraph, getGeometry, getPhoto } from './external.js';
+import { getGraph, getGeometry, getPhoto, curatedPhotos } from './external.js';
 import { buildOrder, optimizeOrder, totalFor, relevance } from './algorithms.js';
 import metadata from '../package.json' with { type: 'json' };
 
@@ -156,6 +156,7 @@ export function createServer(db = openDb(), {
       if (req.method === 'GET' && u.pathname === '/api/catalog') return send(res, 200, {
         cities,
         places,
+        photos: curatedPhotos,
         streetConfigured: !!process.env.ORS_API_KEY?.trim(),
         feedbackEnabled: survey.mode !== 'off'
       });

@@ -1,158 +1,1002 @@
 {
-  "Colosseum": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+  "Albertina, Vienna": {
     "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/330px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wien_-_Albertina.JPG/960px-Wien_-_Albertina.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Wien_-_Albertina.JPG/960px-Wien_-_Albertina.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wien_-_Albertina.JPG"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-    "author": "DAVID ILIFF",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "curated": true
-  },
-  "Rome": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/330px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
-    "author": "DAVID ILIFF",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "curated": true
-  },
-  "Florence Cathedral": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/330px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-    "author": "Vyacheslav Argenberg / www.vascoplanet.com",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "curated": true
-  },
-  "Florence": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/330px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
-    "author": "Vyacheslav Argenberg / www.vascoplanet.com",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "curated": true
-  },
-  "Musée d'Orsay": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/330px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-    "author": "DiscoA340",
+    "author": "C.Stadler/Bwag",
+    "curated": true,
     "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
-  },
-  "Paris": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/330px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
-    "author": "DiscoA340",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
-  },
-  "Belvedere, Vienna": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/330px-Belvedere_Palace_(upper).jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/4f/Belvedere_Palace_(upper).jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Belvedere_Palace_(upper).jpg",
-    "author": "Vitold Muratov",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
-  },
-  "Vienna": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/330px-Belvedere_Palace_(upper).jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/4f/Belvedere_Palace_(upper).jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Belvedere_Palace_(upper).jpg",
-    "author": "Vitold Muratov",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
-  },
-  "Rijksmuseum": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
-    "alternates": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/330px-Rijksmuseum_Amsterdam.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/0/0b/Rijksmuseum_Amsterdam.jpg"
-    ],
-    "source": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_Amsterdam.jpg",
-    "author": "Markus Würfel",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "curated": true
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wien_-_Albertina.JPG/960px-Wien_-_Albertina.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Albertina.JPG",
+    "url": "/photos/f2412fcab7778b832e.jpg"
   },
   "Amsterdam": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
     "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/330px-Rijksmuseum_Amsterdam.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/0/0b/Rijksmuseum_Amsterdam.jpg"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_Amsterdam.jpg",
     "author": "Markus Würfel",
+    "curated": true,
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "curated": true
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_Amsterdam.jpg",
+    "url": "/photos/a4784377cf1e1dea74.jpg"
+  },
+  "Amsterdam Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ingang_Amsterdam_Museum.jpg/960px-Ingang_Amsterdam_Museum.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Ingang_Amsterdam_Museum.jpg/960px-Ingang_Amsterdam_Museum.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ingang_Amsterdam_Museum.jpg"
+    ],
+    "author": "Maarten Jansen",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ingang_Amsterdam_Museum.jpg/960px-Ingang_Amsterdam_Museum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ingang_Amsterdam_Museum.jpg",
+    "url": "/photos/81a384d51a0c663a62.jpg"
+  },
+  "Anne Frank House": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg"
+    ],
+    "author": "Dietmar Rabich",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Anne-Frank-Huis_--_2015_--_7185.jpg",
+    "url": "/photos/9c4508b47aca35097e.jpg"
+  },
+  "Armenian Cathedral of Lviv": {
+    "alternates": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/4a/Lviv-Armenian.jpg"
+    ],
+    "author": "Varga Attila",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Lviv-Armenian.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lviv-Armenian.jpg",
+    "url": "/photos/e6f521d8afc0d3bfb0.jpg"
+  },
+  "Bargello": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg/960px-Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg/960px-Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/a/af/Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg"
+    ],
+    "author": "Armin Kleiner",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg/960px-Florence%2C_Bargello%2C_Sala_di_Donatello_%28detail%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence,_Bargello,_Sala_di_Donatello_(detail).jpg",
+    "url": "/photos/47634e11bb4c37332f.jpg"
+  },
+  "Belvedere, Vienna": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/330px-Belvedere_Palace_(upper).jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4f/Belvedere_Palace_(upper).jpg"
+    ],
+    "author": "Vitold Muratov",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belvedere_Palace_(upper).jpg",
+    "url": "/photos/8a78c2a08dafd4f0aa.jpg"
+  },
+  "Boim Chapel": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Lwow_kaplica_Boimow_2.jpg/960px-Lwow_kaplica_Boimow_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Lwow_kaplica_Boimow_2.jpg/960px-Lwow_kaplica_Boimow_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/61/Lwow_kaplica_Boimow_2.jpg"
+    ],
+    "author": "Red 81",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Lwow_kaplica_Boimow_2.jpg/960px-Lwow_kaplica_Boimow_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lwow_kaplica_Boimow_2.jpg",
+    "url": "/photos/5b3d535c242b2b0a69.jpg"
+  },
+  "Capitoline Museums": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG/960px-0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG/960px-0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/3/34/0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG"
+    ],
+    "author": "Jean-Pol GRANDMONT",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG/960px-0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Cordonata_-_Dioscuri_-_Palazzo_Senatorio.JPG",
+    "url": "/photos/54d56bd58616d14700.jpg"
+  },
+  "Castel Sant'Angelo": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Castel_Sant%27Angelo_at_Night.jpg/960px-Castel_Sant%27Angelo_at_Night.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Castel_Sant%27Angelo_at_Night.jpg/960px-Castel_Sant%27Angelo_at_Night.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/57/Castel_Sant%27Angelo_at_Night.jpg"
+    ],
+    "author": "Livioandronico2013",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Castel_Sant%27Angelo_at_Night.jpg/960px-Castel_Sant%27Angelo_at_Night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg",
+    "url": "/photos/57c46d3a8b3e2f940b.jpg"
+  },
+  "Colosseum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/330px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg"
+    ],
+    "author": "DAVID ILIFF",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+    "url": "/photos/f19832b01e1146b1ae.jpg"
   },
   "Dominican Church, Lviv": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
     "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/330px-DominicanChurchLviv.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/9/96/DominicanChurchLviv.jpg"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:DominicanChurchLviv.jpg",
     "author": "Romankravchuk",
+    "curated": true,
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DominicanChurchLviv.jpg",
+    "url": "/photos/61385bd0c1c9432392.jpg"
+  },
+  "Florence": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/330px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg"
+    ],
+    "author": "Vyacheslav Argenberg / www.vascoplanet.com",
+    "curated": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+    "url": "/photos/33ab9526cc6b0bbe7c.jpg"
+  },
+  "Florence Cathedral": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/330px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg"
+    ],
+    "author": "Vyacheslav Argenberg / www.vascoplanet.com",
+    "curated": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg/960px-Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence%2C_Italy%2C_Brunelleschi's_Dome_of_Florence_Cathedral.jpg",
+    "url": "/photos/33ab9526cc6b0bbe7c.jpg"
+  },
+  "Galleria Borghese": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg/960px-Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg/960px-Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg"
+    ],
+    "author": "Chabe01",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg/960px-Galerie_Borgh%C3%A8se_-_Rome_%28IT62%29_-_2021-08-30_-_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Galerie_Borgh%C3%A8se_-_Rome_(IT62)_-_2021-08-30_-_3.jpg",
+    "url": "/photos/a15758d53d8880f513.jpg"
+  },
+  "Galleria dell'Accademia": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg/960px-David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg/960px-David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d5/David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg"
+    ],
+    "author": "Rhododendrites",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg/960px-David_at_the_Galleria_dell%27Accademia_%2861351%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:David_at_the_Galleria_dell%27Accademia_(61351).jpg",
+    "url": "/photos/95d8e098e279b3d92e.jpg"
+  },
+  "Hofburg": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wien_-_Neue_Hofburg.JPG/960px-Wien_-_Neue_Hofburg.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Wien_-_Neue_Hofburg.JPG/960px-Wien_-_Neue_Hofburg.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/3/31/Wien_-_Neue_Hofburg.JPG"
+    ],
+    "author": "C.Stadler/Bwag",
+    "curated": true,
+    "license": "CC BY-SA 3.0 at",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wien_-_Neue_Hofburg.JPG/960px-Wien_-_Neue_Hofburg.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG",
+    "url": "/photos/413bd8928988fec891.jpg"
+  },
+  "Karlskirche": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Karlskirche_Abendsonne_1.jpg/960px-Karlskirche_Abendsonne_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Karlskirche_Abendsonne_1.jpg/960px-Karlskirche_Abendsonne_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/3/39/Karlskirche_Abendsonne_1.jpg"
+    ],
+    "author": "Thomas Ledl",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Karlskirche_Abendsonne_1.jpg/960px-Karlskirche_Abendsonne_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Karlskirche_Abendsonne_1.jpg",
+    "url": "/photos/31c3fa8386b2a34db9.jpg"
+  },
+  "Kunsthistorisches Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg/960px-Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg/960px-Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/00/Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg"
+    ],
+    "author": "Manfred Werner - Tsui",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg/960px-Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria-Theresien-Platz_Kunsthistorisches_Museum_Wien_2010.jpg",
+    "url": "/photos/d7fb4b20116c463b6e.jpg"
+  },
+  "Latin Cathedral, Lviv": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lwow_Cathedra.jpg/960px-Lwow_Cathedra.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Lwow_Cathedra.jpg/960px-Lwow_Cathedra.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lwow_Cathedra.jpg"
+    ],
+    "author": "Сергій Криниця (Haidamac)",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lwow_Cathedra.jpg/960px-Lwow_Cathedra.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lwow_Cathedra.jpg",
+    "url": "/photos/c8256f3c32d947bd97.jpg"
+  },
+  "Leopold Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Wien_07_Leopold_Museum_a.jpg/960px-Wien_07_Leopold_Museum_a.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Wien_07_Leopold_Museum_a.jpg/960px-Wien_07_Leopold_Museum_a.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/43/Wien_07_Leopold_Museum_a.jpg"
+    ],
+    "author": "Gugerell",
+    "curated": true,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Wien_07_Leopold_Museum_a.jpg/960px-Wien_07_Leopold_Museum_a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_07_Leopold_Museum_a.jpg",
+    "url": "/photos/62a01931f9586a80ab.jpg"
+  },
+  "Louvre": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/66/Louvre_Museum_Wikimedia_Commons.jpg"
+    ],
+    "author": "Benh LIEU SONG ( Flickr )",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+    "url": "/photos/534262fc8f18ccb3e6.jpg"
   },
   "Lviv": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
     "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/330px-DominicanChurchLviv.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/9/96/DominicanChurchLviv.jpg"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:DominicanChurchLviv.jpg",
     "author": "Romankravchuk",
+    "curated": true,
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "curated": true
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DominicanChurchLviv.jpg/960px-DominicanChurchLviv.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DominicanChurchLviv.jpg",
+    "url": "/photos/61385bd0c1c9432392.jpg"
+  },
+  "Lviv Historical Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/6_Market_Square%2C_Lviv_%2801%29.jpg/960px-6_Market_Square%2C_Lviv_%2801%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/6_Market_Square%2C_Lviv_%2801%29.jpg/960px-6_Market_Square%2C_Lviv_%2801%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/a/ac/6_Market_Square%2C_Lviv_%2801%29.jpg"
+    ],
+    "author": "Aeou",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/6_Market_Square%2C_Lviv_%2801%29.jpg/960px-6_Market_Square%2C_Lviv_%2801%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:6_Market_Square,_Lviv_(01).jpg",
+    "url": "/photos/8f629d6cdf805858a4.jpg"
+  },
+  "Lviv National Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg/960px-%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg/960px-%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/44/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg"
+    ],
+    "author": "Wereskowa",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg/960px-%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_20.jpg",
+    "url": "/photos/f6ca0e776371498600.jpg"
+  },
+  "Lviv Theatre of Opera and Ballet": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg/960px-thumbnail.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg/960px-thumbnail.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/67/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg"
+    ],
+    "author": "Konstantin Brizhnichenko",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg/960px-thumbnail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg",
+    "url": "/photos/02c26fa7786ba52595.jpg"
+  },
+  "Market Square, Lviv": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Town_hall_in_Lviv2018.jpg/960px-Town_hall_in_Lviv2018.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Town_hall_in_Lviv2018.jpg/960px-Town_hall_in_Lviv2018.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0f/Town_hall_in_Lviv2018.jpg"
+    ],
+    "author": "Romankravchuk",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Town_hall_in_Lviv2018.jpg/960px-Town_hall_in_Lviv2018.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_hall_in_Lviv2018.jpg",
+    "url": "/photos/594f789e05c87576f6.jpg"
+  },
+  "Medici Chapels": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Medici_Chapel_Interior.jpg/960px-Medici_Chapel_Interior.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Medici_Chapel_Interior.jpg/960px-Medici_Chapel_Interior.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b6/Medici_Chapel_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    ],
+    "author": "Giulio09445",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Medici_Chapel_Interior.jpg/960px-Medici_Chapel_Interior.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Medici_Chapel_Interior.jpg",
+    "url": "/photos/73bc507fc0ce54ea22.jpg"
+  },
+  "Museum Willet-Holthuysen": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Willet-holthuysen.jpg/960px-Willet-holthuysen.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Willet-holthuysen.jpg/960px-Willet-holthuysen.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9a/Willet-holthuysen.jpg"
+    ],
+    "author": "Jvhertum",
+    "curated": true,
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Willet-holthuysen.jpg/960px-Willet-holthuysen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Willet-holthuysen.jpg",
+    "url": "/photos/038a1d4d3df9d31b7d.jpg"
+  },
+  "Museum of Applied Arts, Vienna": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg/960px-Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg/960px-Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg"
+    ],
+    "author": "Gugerell",
+    "curated": true,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg/960px-Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_01_Museum_f%C3%BCr_angewandte_Kunst_a.jpg",
+    "url": "/photos/afe22dff061323d34e.jpg"
+  },
+  "Museum of Modern Art, Vienna": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wien_Muzeum_Sztuki_Nowoczesnej.jpg/960px-Wien_Muzeum_Sztuki_Nowoczesnej.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Wien_Muzeum_Sztuki_Nowoczesnej.jpg/960px-Wien_Muzeum_Sztuki_Nowoczesnej.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bb/Wien_Muzeum_Sztuki_Nowoczesnej.jpg"
+    ],
+    "author": "Andrzej Otrębski",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wien_Muzeum_Sztuki_Nowoczesnej.jpg/960px-Wien_Muzeum_Sztuki_Nowoczesnej.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_Muzeum_Sztuki_Nowoczesnej.jpg",
+    "url": "/photos/ad41dd310b6b593564.jpg"
+  },
+  "Musée Picasso": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/H%C3%B4tel_Sal%C3%A9.JPG/960px-H%C3%B4tel_Sal%C3%A9.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/H%C3%B4tel_Sal%C3%A9.JPG/960px-H%C3%B4tel_Sal%C3%A9.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/9/93/H%C3%B4tel_Sal%C3%A9.JPG"
+    ],
+    "author": "LPLT",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/H%C3%B4tel_Sal%C3%A9.JPG/960px-H%C3%B4tel_Sal%C3%A9.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Sal%C3%A9.JPG",
+    "url": "/photos/d4d4735c94e29881c9.jpg"
+  },
+  "Musée Rodin": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Le_mus%C3%A9e_Rodin.jpg/960px-Le_mus%C3%A9e_Rodin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Le_mus%C3%A9e_Rodin.jpg/960px-Le_mus%C3%A9e_Rodin.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/dd/Le_mus%C3%A9e_Rodin.jpg"
+    ],
+    "author": "Dalbera",
+    "curated": true,
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Le_mus%C3%A9e_Rodin.jpg/960px-Le_mus%C3%A9e_Rodin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_Rodin.jpg",
+    "url": "/photos/9c903189570aeedf00.jpg"
+  },
+  "Musée d'Orsay": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/330px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg"
+    ],
+    "author": "DiscoA340",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+    "url": "/photos/82fd461c8a99c3b7b9.jpg"
+  },
+  "Musée de Cluny": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg/960px-Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg/960px-Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/21/Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg"
+    ],
+    "author": "Pline",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg/960px-Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_2012-aout-0006-2-Hotel-de-Cluny.jpg",
+    "url": "/photos/fd075b33d45b36a841.jpg"
+  },
+  "Musée de l'Orangerie": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG/960px-Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG/960px-Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG"
+    ],
+    "author": "Homonihilis",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG/960px-Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%E2%80%99Orangerie_exterior.JPG",
+    "url": "/photos/6c9d56caed8606755f.jpg"
+  },
+  "Nieuwe Kerk, Amsterdam": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg/960px-Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg/960px-Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/dc/Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg"
+    ],
+    "author": "Diego Delso",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg/960px-Iglesia_Nueva%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_10-12_HDR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_Nueva,_%C3%81msterdam,_Pa%C3%ADses_Bajos,_2016-05-30,_DD_10-12_HDR.jpg",
+    "url": "/photos/e05765f69db786e5fd.jpg"
+  },
+  "Notre-Dame de Paris": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg"
+    ],
+    "author": "Ali Sabbagh",
+    "curated": true,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+    "url": "/photos/0546fd21d83f8592f9.jpg"
+  },
+  "Oude Kerk, Amsterdam": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Amsterdam-508-Oude_Kerk-2010-gje.jpg/960px-Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Amsterdam-508-Oude_Kerk-2010-gje.jpg/960px-Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/69/Amsterdam-508-Oude_Kerk-2010-gje.jpg"
+    ],
+    "author": "Gerd Eichmann",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Amsterdam-508-Oude_Kerk-2010-gje.jpg/960px-Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+    "url": "/photos/79ae65fb0af0e7f258.jpg"
+  },
+  "Palazzo Barberini": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Palazzo_Barberini_-_esterno.jpg/960px-Palazzo_Barberini_-_esterno.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Palazzo_Barberini_-_esterno.jpg/960px-Palazzo_Barberini_-_esterno.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/06/Palazzo_Barberini_-_esterno.jpg"
+    ],
+    "author": "PubblicUsername",
+    "curated": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Palazzo_Barberini_-_esterno.jpg/960px-Palazzo_Barberini_-_esterno.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Barberini_-_esterno.jpg",
+    "url": "/photos/7259e2376b757900ad.jpg"
+  },
+  "Palazzo Pitti": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg/960px-Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg/960px-Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg"
+    ],
+    "author": "Almaak at Italian Wikipedia",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg/960px-Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+    "url": "/photos/4bf49ab08d8c8d50c5.jpg"
+  },
+  "Palazzo Vecchio": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg/960px-Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg/960px-Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b3/Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg"
+    ],
+    "author": "Francesco Bini",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg/960px-Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_della_signoria,_palazzo_vecchio,_veduta_01.jpg",
+    "url": "/photos/aaaf144ea8e148225b.jpg"
+  },
+  "Pantheon, Rome": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg"
+    ],
+    "author": "NikonZ7II",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+    "url": "/photos/0d8b0d8bc0714f2bda.jpg"
+  },
+  "Panthéon": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pantheon_of_Paris_007.JPG/960px-Pantheon_of_Paris_007.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pantheon_of_Paris_007.JPG/960px-Pantheon_of_Paris_007.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/8/80/Pantheon_of_Paris_007.JPG"
+    ],
+    "author": "Moonik",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pantheon_of_Paris_007.JPG/960px-Pantheon_of_Paris_007.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG",
+    "url": "/photos/d18b7903dd7896e305.jpg"
+  },
+  "Paris": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/330px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg"
+    ],
+    "author": "DiscoA340",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg/960px-Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Mus%C3%A9e_d'Orsay.jpg",
+    "url": "/photos/82fd461c8a99c3b7b9.jpg"
+  },
+  "Petit Palais": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Petit-Palais-Paris-02-2018.jpg/960px-Petit-Palais-Paris-02-2018.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Petit-Palais-Paris-02-2018.jpg/960px-Petit-Palais-Paris-02-2018.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/71/Petit-Palais-Paris-02-2018.jpg"
+    ],
+    "author": "Gunnar Klack",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Petit-Palais-Paris-02-2018.jpg/960px-Petit-Palais-Paris-02-2018.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Petit-Palais-Paris-02-2018.jpg",
+    "url": "/photos/6efe5a0d2c4c0bfc4d.jpg"
+  },
+  "Piazza Navona": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/08/Piazza_Navona_%28Rome%29_at_night.jpg"
+    ],
+    "author": "NikonZ7II",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg",
+    "url": "/photos/21643f0b428b56aca5.jpg"
+  },
+  "Ponte Vecchio": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg/960px-Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg/960px-Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg"
+    ],
+    "author": "Ingo Mehling",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg/960px-Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+    "url": "/photos/2e41ec150b4a6dd5b2.jpg"
+  },
+  "Potocki Palace, Lviv": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg/960px-%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg/960px-%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg"
+    ],
+    "author": "Andrey Okhrimets",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg/960px-%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%9F%D0%BE%D1%82%D0%BE%D1%86%D0%BA%D0%B8%D1%85.jpg",
+    "url": "/photos/0e1846172347159868.jpg"
+  },
+  "Rembrandt House Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rembrandshuis.jpg/960px-Rembrandshuis.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Rembrandshuis.jpg/960px-Rembrandshuis.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/45/Rembrandshuis.jpg"
+    ],
+    "author": "14:43, 17 October 2006",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rembrandshuis.jpg/960px-Rembrandshuis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandshuis.jpg",
+    "url": "/photos/bedabe5ed2e5c90962.jpg"
+  },
+  "Rijksmuseum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/330px-Rijksmuseum_Amsterdam.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0b/Rijksmuseum_Amsterdam.jpg"
+    ],
+    "author": "Markus Würfel",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rijksmuseum_Amsterdam.jpg/960px-Rijksmuseum_Amsterdam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_Amsterdam.jpg",
+    "url": "/photos/a4784377cf1e1dea74.jpg"
+  },
+  "Roman Forum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg"
+    ],
+    "author": "Wolfgang Moroder",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "url": "/photos/214cf289ddeb42afdf.jpg"
+  },
+  "Rome": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/330px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg"
+    ],
+    "author": "DAVID ILIFF",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+    "url": "/photos/f19832b01e1146b1ae.jpg"
+  },
+  "Royal Palace of Amsterdam": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paleis_op_de_Dam_2026.jpg/960px-Paleis_op_de_Dam_2026.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Paleis_op_de_Dam_2026.jpg/960px-Paleis_op_de_Dam_2026.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5c/Paleis_op_de_Dam_2026.jpg"
+    ],
+    "author": "Deerpeter / Deer Peter B.V.",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paleis_op_de_Dam_2026.jpg/960px-Paleis_op_de_Dam_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paleis_op_de_Dam_2026.jpg",
+    "url": "/photos/362b07b163fcfce14a.jpg"
+  },
+  "Sainte-Chapelle": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/Sainte_Chapelle_-_Upper_level_1.jpg"
+    ],
+    "author": "Didier B ( Sam67fr )",
+    "curated": true,
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+    "url": "/photos/7ea20ad08ca204d7a8.jpg"
+  },
+  "San Luigi dei Francesi": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg/960px-%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg/960px-%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg"
+    ],
+    "author": "Chabe01",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg/960px-%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Luigi_Francesi_-_Rome_(IT62)_-_2021-08-28_-_2.jpg",
+    "url": "/photos/d589a61ddca69579ff.jpg"
+  },
+  "Santa Croce, Florence": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg/960px-Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg/960px-Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg"
+    ],
+    "author": "Diego Delso",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg/960px-Bas%C3%ADlica_de_la_Santa_Cruz%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_95.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Santa_Cruz,_Florencia,_Italia,_2022-09-18,_DD_95.jpg",
+    "url": "/photos/66fcf68c7b09e5abde.jpg"
+  },
+  "Santa Maria Novella": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Florence%2C_Santa_Maria_Novella%2C_facade.jpg/960px-Florence%2C_Santa_Maria_Novella%2C_facade.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Florence%2C_Santa_Maria_Novella%2C_facade.jpg/960px-Florence%2C_Santa_Maria_Novella%2C_facade.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/8/89/Florence%2C_Santa_Maria_Novella%2C_facade.jpg"
+    ],
+    "author": "Armin Kleiner",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Florence%2C_Santa_Maria_Novella%2C_facade.jpg/960px-Florence%2C_Santa_Maria_Novella%2C_facade.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg",
+    "url": "/photos/cb6f3f100d846a2be2.jpg"
+  },
+  "St. George's Cathedral, Lviv": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sobor_Sv_Yura_Lviv.JPG/960px-Sobor_Sv_Yura_Lviv.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sobor_Sv_Yura_Lviv.JPG/960px-Sobor_Sv_Yura_Lviv.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sobor_Sv_Yura_Lviv.JPG"
+    ],
+    "author": "Fed4ev",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sobor_Sv_Yura_Lviv.JPG/960px-Sobor_Sv_Yura_Lviv.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Sobor_Sv_Yura_Lviv.JPG",
+    "url": "/photos/c4b65893e26580fe44.jpg"
+  },
+  "St. Stephen's Cathedral, Vienna": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wien_-_Stephansdom_%281%29.JPG"
+    ],
+    "author": "C.Stadler/Bwag",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+    "url": "/photos/2faa6826ef89526461.jpg"
+  },
+  "Stedelijk Museum Amsterdam": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg/960px-De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg/960px-De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/61/De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg"
+    ],
+    "author": "John Lewis Marshall",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg/960px-De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg",
+    "url": "/photos/07003959baaafd0f18.jpg"
+  },
+  "Trevi Fountain": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c7/Trevi_Fountain_-_Roma.jpg"
+    ],
+    "author": "NikonZ7II",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+    "url": "/photos/099d4d1d6457a053c4.jpg"
+  },
+  "Uffizi": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg/960px-Florence%2C_Italy_-_panoramio_%28125%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg/960px-Florence%2C_Italy_-_panoramio_%28125%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg"
+    ],
+    "author": "Arek N.",
+    "curated": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg/960px-Florence%2C_Italy_-_panoramio_%28125%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg",
+    "url": "/photos/db4aa1a2f7ad3d129d.jpg"
+  },
+  "Van Gogh Museum": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg/960px-Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg/960px-Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e5/Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg"
+    ],
+    "author": "User:A,Ocram",
+    "curated": true,
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg/960px-Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Museum_in_Amsterdam_am_Abend.jpg",
+    "url": "/photos/62e857bae088412ad3.jpg"
+  },
+  "Vienna": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/330px-Belvedere_Palace_(upper).jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4f/Belvedere_Palace_(upper).jpg"
+    ],
+    "author": "Vitold Muratov",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belvedere_Palace_(upper).jpg/960px-Belvedere_Palace_(upper).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belvedere_Palace_(upper).jpg",
+    "url": "/photos/8a78c2a08dafd4f0aa.jpg"
+  },
+  "Vienna State Opera": {
+    "alternates": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/Wiener_Staatsoper_Front.jpg"
+    ],
+    "author": "Wiener Staatsoper GmbH",
+    "curated": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Resized and JPEG-compressed for the web",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg",
+    "url": "/photos/e366c531d2c01f6283.jpg"
   }
 }
